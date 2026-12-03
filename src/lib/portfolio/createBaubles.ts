@@ -2,7 +2,7 @@ import { sizeSteps, type BaubleProps } from "@/lib/portfolio/pointerState";
 import { PUZZLE_VARIANT_COUNT } from "@/lib/portfolio/puzzleGeometry";
 
 export const BAUBLE_COUNT = 42;
-export const BAUBLE_COUNT_MOBILE = 15;
+export const BAUBLE_COUNT_MOBILE = 34;
 /** 배경 그림의 꽃송이 크기에 맞춘 조각 크기 배율 */
 const PIECE_SCALE = 0.8;
 
