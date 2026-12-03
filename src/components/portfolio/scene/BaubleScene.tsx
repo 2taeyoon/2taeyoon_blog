@@ -9,6 +9,8 @@ import { EffectComposer, N8AO, Noise, ToneMapping } from "@react-three/postproce
 import { BlendFunction, ToneMappingMode } from "postprocessing";
 import {
   coreGlow,
+  pointerState,
+  puzzleSimulation,
   mainExit,
   mainRenderState,
   type BaubleProps,
@@ -84,13 +86,45 @@ function ShadowUpdateGate({ target }: { target: React.RefObject<THREE.Group | nu
   return null;
 }
 
+/** 주황 불빛이 마우스를 따라가기 시작하는 거리 (꽃송이 반지름 1 기준) */
+const GLOW_FOLLOW_REACH = 1.15;
+/** 불빛이 마우스·중심으로 옮겨 가는 빠르기 (클수록 빠르다) */
+const GLOW_FOLLOW_SPEED = 5;
+/** 평소 불빛 깊이 — 꽃송이 뒤쪽에서 새어 나온다 */
+const GLOW_REST_DEPTH = -0.6;
+/**
+ * 마우스를 따라갈 때 불빛 깊이 — 조각들 사이(z 0~4)로 끌어올린다.
+ * 마우스 구가 조각을 밀어내 마우스 바로 아래는 비므로, 그 둘레 조각의 안쪽 면이 물들게 한다
+ */
+const GLOW_HOVER_DEPTH = 1.2;
+
 /**
  * 꽃송이 속 주황 불빛(coreGlow)을 꽃송이 자리에 맞춘다.
- * 꽃송이 자리는 화면 크기에 따라 바뀌므로 매 프레임 따라간다.
+ * 마우스가 꽃송이 위에 있으면 불빛이 마우스가 있는 조각 쪽으로 옮겨 가고, 벗어나면 가운데로 돌아온다.
  */
 function FlowerCoreGlowSync() {
-  useFrame(() => {
-    coreGlow.center.value.set(flowerAnchor.x, flowerAnchor.y - flowerAnchor.ry * 0.1, -0.6);
+  const placed = useRef(false);
+
+  useFrame((_, delta) => {
+    const restX = flowerAnchor.x;
+    const restY = flowerAnchor.y - flowerAnchor.ry * 0.1;
+    const pointerActive = pointerState.z > -50 && !puzzleSimulation.paused;
+    const reach = Math.hypot(
+      (pointerState.x - flowerAnchor.x) / flowerAnchor.rx,
+      (pointerState.y - flowerAnchor.y) / flowerAnchor.ry,
+    );
+    const hovering = pointerActive && reach < GLOW_FOLLOW_REACH;
+
+    const center = coreGlow.center.value;
+    // 첫 프레임에는 옮겨 가는 연출 없이 바로 제자리에 둔다
+    if (!placed.current) {
+      placed.current = true;
+      center.set(restX, restY, GLOW_REST_DEPTH);
+    }
+    const ease = 1 - Math.exp(-GLOW_FOLLOW_SPEED * Math.min(delta, 0.1));
+    center.x += ((hovering ? pointerState.x : restX) - center.x) * ease;
+    center.y += ((hovering ? pointerState.y : restY) - center.y) * ease;
+    center.z += ((hovering ? GLOW_HOVER_DEPTH : GLOW_REST_DEPTH) - center.z) * ease;
     coreGlow.radius.value.set(flowerAnchor.rx, flowerAnchor.ry);
   });
 
