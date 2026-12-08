@@ -79,6 +79,42 @@ function createGrainBumpTexture() {
   return texture;
 }
 
+/** 기본 테마의 꽃송이 불빛 */
+const FABRIC_GLOW = "#ff7a2c";
+/** 무채색(검정·흰색) 조각에는 은은한 호박색 불빛 */
+const NEUTRAL_GLOW = "#ffa556";
+
+/**
+ * 테마 색조별 꽃송이 불빛 [색조 범위 끝, 불빛 색].
+ * 정반대 색은 섞이는 부분이 회색으로 탁해지므로, 색상환에서 적당히 떨어진 색을 골라
+ * 조각 색과 섞여도 맑고 테마마다 빛이 뚜렷이 다르게 보이게 했다.
+ */
+const GLOW_BY_HUE: Array<[number, string]> = [
+  [0.035, "#ffc23a"], // 빨강 → 금빛 (불꽃)
+  [0.105, "#ff5c8a"], // 주황 → 장밋빛 (노을)
+  [0.2, "#ff4a1f"], // 노랑 → 붉은 잉걸불
+  [0.45, "#d8ff3a"], // 초록 → 연두빛 (반딧불)
+  [0.55, "#a77bff"], // 청록 → 보랏빛
+  [0.72, FABRIC_GLOW], // 파랑·남색 → 기본 테마와 같은 주황
+  [0.85, "#ff4fb8"], // 보라 → 분홍빛
+  [0.95, "#ff9a3c"], // 자홍·분홍 → 살구빛
+  [1, "#ffc23a"], // 다시 빨강
+];
+/** 갈색(어두운 주황)은 주황과 구분되게 촛불 같은 크림빛 */
+const BROWN_GLOW = "#ffe0a3";
+
+/** 테마색에 어울리는 꽃송이 불빛 색 */
+function coreGlowColorFor(ballColor: string) {
+  const color = new THREE.Color(ballColor);
+  const hsl = { h: 0, s: 0, l: 0 };
+  color.getHSL(hsl, THREE.SRGBColorSpace);
+  if (hsl.s < 0.08) return new THREE.Color(NEUTRAL_GLOW);
+  if (hsl.h >= 0.035 && hsl.h < 0.13 && hsl.l < 0.33) return new THREE.Color(BROWN_GLOW);
+
+  const glow = GLOW_BY_HUE.find(([end]) => hsl.h < end)?.[1] ?? FABRIC_GLOW;
+  return new THREE.Color(glow);
+}
+
 /** 공유 baubleMaterial에 팔레트/커스텀 색 적용 */
 export function applyBallColor(ballColor: string) {
   if (ballColor === "fabric") {
@@ -90,12 +126,14 @@ export function applyBallColor(ballColor: string) {
     baubleMaterial.color.setHex(0xffffff);
     // 자체 발광을 낮춰야 조명 음영이 살아나 그림처럼 차분해진다
     baubleMaterial.emissive.setHex(0xffffff).multiplyScalar(0.07);
+    coreGlow.color.value.set(FABRIC_GLOW);
     coreGlow.strength.value = 1;
     baubleMaterial.needsUpdate = true;
     return;
   }
 
-  coreGlow.strength.value = 0;
+  coreGlow.color.value.copy(coreGlowColorFor(ballColor));
+  coreGlow.strength.value = 1;
   baubleMaterial.map = null;
   baubleMaterial.emissiveMap = null;
   baubleMaterial.bumpMap = null;
