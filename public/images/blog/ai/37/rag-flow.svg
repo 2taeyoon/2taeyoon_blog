@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:19px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .lab{font-size:16px;font-weight:700}
+      .ln{stroke:#8ea2c8;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="420" rx="20" fill="#0f1629"/>
+
+  <text x="30" y="44" class="lab" fill="#7aa7ff">① 미리 해 두기 — 색인(Indexing)</text>
+  <g>
+    <rect x="30" y="62" width="190" height="86" rx="14" class="box"/><rect x="30" y="62" width="190" height="5" rx="2" fill="#7aa7ff"/>
+    <text x="125" y="100" text-anchor="middle" class="h">문서 모으기</text>
+    <text x="125" y="126" text-anchor="middle" class="s">장애 기록 · 가이드 · 카드</text>
+    <rect x="267" y="62" width="190" height="86" rx="14" class="box"/><rect x="267" y="62" width="190" height="5" rx="2" fill="#7aa7ff"/>
+    <text x="362" y="100" text-anchor="middle" class="h">청킹</text>
+    <text x="362" y="126" text-anchor="middle" class="s">검색 단위로 자르기</text>
+    <rect x="504" y="62" width="190" height="86" rx="14" class="box"/><rect x="504" y="62" width="190" height="5" rx="2" fill="#7aa7ff"/>
+    <text x="599" y="100" text-anchor="middle" class="h">임베딩 · 색인</text>
+    <text x="599" y="126" text-anchor="middle" class="s">뜻 벡터 + 글자 조각</text>
+    <rect x="741" y="62" width="190" height="86" rx="14" class="box"/><rect x="741" y="62" width="190" height="5" rx="2" fill="#7aa7ff"/>
+    <text x="836" y="100" text-anchor="middle" class="h">저장소</text>
+    <text x="836" y="126" text-anchor="middle" class="s">SQLite · 메모리</text>
+    <path d="M220,105 H262" class="ln" marker-end="url(#a)"/>
+    <path d="M457,105 H499" class="ln" marker-end="url(#a)"/>
+    <path d="M694,105 H736" class="ln" marker-end="url(#a)"/>
+  </g>
+
+  <path d="M836,148 V196 H362 V254" class="ln" stroke-dasharray="6 6" marker-end="url(#a)"/>
+  <text x="600" y="188" text-anchor="middle" class="s">질문이 오면 여기서 찾아본다</text>
+
+  <text x="30" y="236" class="lab" fill="#34d399">② 질문이 오면 — 검색(R) → 생성(G)</text>
+  <g>
+    <rect x="30" y="260" width="190" height="86" rx="14" class="box"/><rect x="30" y="260" width="190" height="5" rx="2" fill="#34d399"/>
+    <text x="125" y="298" text-anchor="middle" class="h">질문</text>
+    <text x="125" y="324" text-anchor="middle" class="s">"디스크가 꽉 찼어"</text>
+    <rect x="267" y="260" width="190" height="86" rx="14" class="box"/><rect x="267" y="260" width="190" height="5" rx="2" fill="#34d399"/>
+    <text x="362" y="298" text-anchor="middle" class="h">검색 (R)</text>
+    <text x="362" y="324" text-anchor="middle" class="s">관련 조각 몇 개 찾기</text>
+    <rect x="504" y="260" width="190" height="86" rx="14" class="box"/><rect x="504" y="260" width="190" height="5" rx="2" fill="#34d399"/>
+    <text x="599" y="298" text-anchor="middle" class="h">LLM (G)</text>
+    <text x="599" y="324" text-anchor="middle" class="s">질문 + 찾은 근거</text>
+    <rect x="741" y="260" width="190" height="86" rx="14" class="box" stroke="#34d399"/><rect x="741" y="260" width="190" height="5" rx="2" fill="#34d399"/>
+    <text x="836" y="298" text-anchor="middle" class="h">근거 있는 답</text>
+    <text x="836" y="324" text-anchor="middle" class="s">출처와 함께</text>
+    <path d="M220,303 H262" class="ln" marker-end="url(#a)"/>
+    <path d="M457,303 H499" class="ln" marker-end="url(#a)"/>
+    <path d="M694,303 H736" class="ln" marker-end="url(#a)"/>
+  </g>
+  <text x="30" y="392" class="s">※ 인쇄 가이드 검색은 G 단계 없이 찾은 원문을 그대로 보여 줍니다.</text>
+</svg>

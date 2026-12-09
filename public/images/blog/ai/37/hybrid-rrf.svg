@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .hit{fill:#123227;stroke:#34d399;stroke-width:2}
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .n{font-size:18px;font-weight:800}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .col{font-size:17px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="960" height="430" rx="20" fill="#0f1629"/>
+
+  <text x="150" y="48" text-anchor="middle" class="col" fill="#fbbf24">키워드 검색 순위</text>
+  <text x="150" y="70" text-anchor="middle" class="s">글자가 그대로 나오나</text>
+  <rect x="40" y="92" width="220" height="56" rx="12" class="hit"/><text x="62" y="126" class="n" fill="#fbbf24">1</text><text x="92" y="126" class="h">문서 A</text>
+  <rect x="40" y="160" width="220" height="56" rx="12" class="box"/><text x="62" y="194" class="n" fill="#fbbf24">2</text><text x="92" y="194" class="h">문서 B</text>
+  <rect x="40" y="228" width="220" height="56" rx="12" class="box"/><text x="62" y="262" class="n" fill="#fbbf24">3</text><text x="92" y="262" class="h">문서 C</text>
+
+  <text x="430" y="48" text-anchor="middle" class="col" fill="#7aa7ff">벡터 검색 순위</text>
+  <text x="430" y="70" text-anchor="middle" class="s">뜻이 비슷한가</text>
+  <rect x="320" y="92" width="220" height="56" rx="12" class="box"/><text x="342" y="126" class="n" fill="#7aa7ff">1</text><text x="372" y="126" class="h">문서 D</text>
+  <rect x="320" y="160" width="220" height="56" rx="12" class="box"/><text x="342" y="194" class="n" fill="#7aa7ff">2</text><text x="372" y="194" class="h">문서 E</text>
+  <rect x="320" y="228" width="220" height="56" rx="12" class="hit"/><text x="342" y="262" class="n" fill="#7aa7ff">3</text><text x="372" y="262" class="h">문서 A</text>
+
+  <path d="M560,188 H610" stroke="#8ea2c8" stroke-width="2.5" marker-end="url(#g)"/>
+
+  <text x="780" y="48" text-anchor="middle" class="col" fill="#34d399">합친 순위 (RRF)</text>
+  <text x="780" y="70" text-anchor="middle" class="s">두 순위의 점수를 더한다</text>
+  <rect x="630" y="92" width="300" height="56" rx="12" class="hit"/><text x="652" y="126" class="n" fill="#34d399">1</text><text x="682" y="126" class="h">문서 A</text><text x="912" y="126" text-anchor="end" class="s">키워드 1등 + 벡터 3등</text>
+  <rect x="630" y="160" width="300" height="56" rx="12" class="box"/><text x="652" y="194" class="n" fill="#34d399">2</text><text x="682" y="194" class="h">문서 D</text><text x="912" y="194" text-anchor="end" class="s">벡터 1등만</text>
+  <rect x="630" y="228" width="300" height="56" rx="12" class="box"/><text x="652" y="262" class="n" fill="#34d399">3</text><text x="682" y="262" class="h">문서 B</text><text x="912" y="262" text-anchor="end" class="s">키워드 2등만</text>
+
+  <rect x="40" y="316" width="890" height="88" rx="14" fill="#131c31" stroke="#24304d"/>
+  <text x="62" y="352" class="h">점수 크기는 버리고 "몇 등이었나"만 본다</text>
+  <text x="62" y="380" class="s">순위가 높을수록 점수를 많이 주고 두 목록의 점수를 더하면, 양쪽에 모두 걸린 문서가 위로 올라온다.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:17px;font-weight:700;fill:#eef2fa}
+      .s{font-size:13.5px;font-weight:500;fill:#9fb0cf}
+      .lab{font-size:16px;font-weight:700}
+      .ln{stroke:#8ea2c8;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="470" rx="20" fill="#0f1629"/>
+
+  <text x="15" y="42" class="lab" fill="#7aa7ff">색인 — 매일 새벽 전체 + 5분마다 새 해결 메모</text>
+  <rect x="15" y="60" width="170" height="110" rx="14" class="box"/><rect x="15" y="60" width="170" height="5" rx="2" fill="#7aa7ff"/>
+  <text x="100" y="94" text-anchor="middle" class="h">수집</text>
+  <text x="100" y="120" text-anchor="middle" class="s">장애 리포트 · 대응 문서</text>
+  <text x="100" y="142" text-anchor="middle" class="s">조치 설명 · 해결 메모</text>
+  <rect x="203" y="60" width="170" height="110" rx="14" class="box" stroke="#f87171"/><rect x="203" y="60" width="170" height="5" rx="2" fill="#f87171"/>
+  <text x="288" y="94" text-anchor="middle" class="h">가리기</text>
+  <text x="288" y="120" text-anchor="middle" class="s">IP · 토큰 · 비밀번호</text>
+  <text x="288" y="142" text-anchor="middle" class="s">이메일을 지움</text>
+  <rect x="391" y="60" width="170" height="110" rx="14" class="box"/><rect x="391" y="60" width="170" height="5" rx="2" fill="#7aa7ff"/>
+  <text x="476" y="94" text-anchor="middle" class="h">청킹</text>
+  <text x="476" y="120" text-anchor="middle" class="s">장애 1건 = 조각 1개</text>
+  <text x="476" y="142" text-anchor="middle" class="s">대응 문서는 약 1000자</text>
+  <rect x="579" y="60" width="170" height="110" rx="14" class="box"/><rect x="579" y="60" width="170" height="5" rx="2" fill="#7aa7ff"/>
+  <text x="664" y="94" text-anchor="middle" class="h">임베딩</text>
+  <text x="664" y="120" text-anchor="middle" class="s">Gemini · 768차원</text>
+  <text x="664" y="142" text-anchor="middle" class="s">한도 걸리면 기다렸다 재시도</text>
+  <rect x="767" y="60" width="178" height="110" rx="14" class="box"/><rect x="767" y="60" width="178" height="5" rx="2" fill="#7aa7ff"/>
+  <text x="856" y="94" text-anchor="middle" class="h">저장 (SQLite)</text>
+  <text x="856" y="120" text-anchor="middle" class="s">벡터 + 키워드 색인</text>
+  <text x="856" y="142" text-anchor="middle" class="s">파일 하나에 같이</text>
+  <path d="M185,115 H198 M373,115 H386 M561,115 H574 M749,115 H762" class="ln" marker-end="url(#g)"/>
+
+  <text x="15" y="222" class="lab" fill="#34d399">검색 — 새 장애 분석 · 채팅 질문</text>
+  <rect x="15" y="290" width="160" height="80" rx="14" class="box"/>
+  <text x="95" y="324" text-anchor="middle" class="h">질문</text>
+  <text x="95" y="350" text-anchor="middle" class="s">가린 뒤 검색</text>
+
+  <rect x="225" y="240" width="250" height="76" rx="14" class="box" stroke="#fbbf24"/>
+  <text x="350" y="272" text-anchor="middle" class="h">키워드 순위</text>
+  <text x="350" y="298" text-anchor="middle" class="s">글자 3개 조각으로 일치 찾기</text>
+  <rect x="225" y="344" width="250" height="76" rx="14" class="box" stroke="#7aa7ff"/>
+  <text x="350" y="376" text-anchor="middle" class="h">벡터 순위</text>
+  <text x="350" y="402" text-anchor="middle" class="s">유사도 0.65 미만은 버림</text>
+  <path d="M175,330 H200 V278 H220 M200,330 V382 H220" class="ln" marker-end="url(#g)"/>
+
+  <rect x="525" y="290" width="160" height="80" rx="14" class="box" stroke="#34d399"/>
+  <text x="605" y="324" text-anchor="middle" class="h">RRF 합치기</text>
+  <text x="605" y="350" text-anchor="middle" class="s">순위 기반 1:1</text>
+  <path d="M475,278 H500 V330 H520 M475,382 H500 V330" class="ln" marker-end="url(#g)"/>
+
+  <rect x="735" y="268" width="210" height="124" rx="14" fill="#123227" stroke="#34d399" stroke-width="2"/>
+  <text x="840" y="302" text-anchor="middle" class="h">리포트의 근거</text>
+  <text x="840" y="328" text-anchor="middle" class="s">비슷한 과거 장애 3~5개</text>
+  <text x="840" y="350" text-anchor="middle" class="s">관련 없으면 0건</text>
+  <text x="840" y="372" text-anchor="middle" class="s">조치 등급은 바꾸지 않음</text>
+  <path d="M685,330 H730" class="ln" marker-end="url(#g)"/>
+  <text x="15" y="452" class="s">※ 가리기는 세 번: 수집 직후 · 임베딩 보내기 직전 · 질문 임베딩 직전</text>
+</svg>
