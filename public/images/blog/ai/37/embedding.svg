@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7aa7ff"/></marker>
+    <marker id="b2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .t{font-size:17px;font-weight:700;fill:#eef2fa}
+    </style>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="#0f1629"/>
+  <text x="30" y="44" class="t">문장을 숫자 벡터로 바꾸면, 뜻이 가까운 문장은 같은 방향을 가리킨다</text>
+
+  <rect x="30" y="80" width="340" height="64" rx="14" class="box"/><circle cx="56" cy="112" r="8" fill="#7aa7ff"/>
+  <text x="76" y="118" class="h">서버 CPU가 100%야</text>
+  <rect x="30" y="162" width="340" height="64" rx="14" class="box"/><circle cx="56" cy="194" r="8" fill="#a78bfa"/>
+  <text x="76" y="200" class="h">프로세서 사용률이 꽉 찼어</text>
+  <rect x="30" y="244" width="340" height="64" rx="14" class="box"/><circle cx="56" cy="276" r="8" fill="#fbbf24"/>
+  <text x="76" y="282" class="h">오늘 점심 뭐 먹지</text>
+
+  <path d="M385,194 H455" stroke="#8ea2c8" stroke-width="2" marker-end="url(#g)"/>
+  <text x="420" y="178" text-anchor="middle" class="s">임베딩</text>
+  <text x="420" y="222" text-anchor="middle" class="s">모델</text>
+
+  <rect x="475" y="70" width="455" height="300" rx="16" fill="#131c31" stroke="#24304d"/>
+  <path d="M520,330 H905 M520,330 V95" stroke="#33415f" stroke-width="1.5"/>
+  <path d="M520,330 L828,128" stroke="#7aa7ff" stroke-width="3.5" marker-end="url(#b)"/>
+  <path d="M520,330 L790,108" stroke="#a78bfa" stroke-width="3.5" marker-end="url(#b2)"/>
+  <path d="M520,330 L880,290" stroke="#fbbf24" stroke-width="3.5" marker-end="url(#o)"/>
+  <text x="535" y="92" class="s" fill="#34d399">각도가 작다 → 뜻이 비슷 (유사도 높음)</text>
+  <text x="700" y="268" class="s">각도가 크다 → 뜻이 다름</text>
+  <text x="890" y="355" text-anchor="end" class="s">실제로는 384~768개 숫자(차원)</text>
+</svg>

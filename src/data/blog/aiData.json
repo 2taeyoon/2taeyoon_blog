@@ -9,7 +9,7 @@
 			"mdFile": "/images/blog/ai/37/37.md",
 			"image": "/images/blog/ai/37/main_image.webp",
 			"sortDate": "2026-12-09",
-			"title": "AXcellent·PrintGuard-AI 기술 총정리: A2A·MCP·RAG",
+			"title": "A2A·MCP·RAG 기술 총정리",
 			"subTitle": "두 프로젝트의 코드를 다시 훑으며 A2A, MCP, RAG, 임베딩, 벡터 검색, 하이브리드 검색이 무엇이고 우리 프로젝트에서 왜, 어떻게 쓰였는지 공부용으로 정리했습니다. 시스템 아키텍처와 안전 실행 관문, 세 가지 RAG의 비교까지 담았습니다.",
 			"hashs": [
 				{"name": "#RAG"},

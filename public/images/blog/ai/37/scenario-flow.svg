@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 420" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .num{font-size:15px;font-weight:800;fill:#0f1629}
+      .ln{stroke:#8ea2c8;stroke-width:2.5;fill:none}
+    </style>
+  </defs>
+  <rect width="990" height="420" rx="20" fill="#0f1629"/>
+
+  <!-- row 1 -->
+  <rect x="30" y="40" width="210" height="140" rx="14" class="box"/>
+  <circle cx="58" cy="70" r="15" fill="#f87171"/><text x="58" y="75" text-anchor="middle" class="num">1</text>
+  <text x="84" y="76" class="h">감지</text>
+  <text x="48" y="112" class="s">결제 실패가 늘자</text>
+  <text x="48" y="134" class="s">고객사 감시가</text>
+  <text x="48" y="156" class="s">"느려짐" 이벤트 전송</text>
+
+  <rect x="270" y="40" width="210" height="140" rx="14" class="box"/>
+  <circle cx="298" cy="70" r="15" fill="#7aa7ff"/><text x="298" y="75" text-anchor="middle" class="num">2</text>
+  <text x="324" y="76" class="h">사건 열기</text>
+  <text x="288" y="112" class="s">총괄 AI가 사건 번호 발급</text>
+  <text x="288" y="134" class="s">같은 장애가 또 오면</text>
+  <text x="288" y="156" class="s">새로 열지 않고 합침</text>
+
+  <rect x="510" y="40" width="210" height="140" rx="14" class="box"/>
+  <circle cx="538" cy="70" r="15" fill="#7aa7ff"/><text x="538" y="75" text-anchor="middle" class="num">3</text>
+  <text x="564" y="76" class="h">진단 · 과거 사례</text>
+  <text x="528" y="112" class="s">인프라 AI: 원인 진단</text>
+  <text x="528" y="134" class="s">아카이브 AI:</text>
+  <text x="528" y="156" class="s">비슷한 과거 사건 검색</text>
+
+  <rect x="750" y="40" width="210" height="140" rx="14" class="box"/>
+  <circle cx="778" cy="70" r="15" fill="#7aa7ff"/><text x="778" y="75" text-anchor="middle" class="num">4</text>
+  <text x="804" y="76" class="h">영향 분석</text>
+  <text x="768" y="112" class="s">데이터 AI:</text>
+  <text x="768" y="134" class="s">실패 주문 · 영향 고객</text>
+  <text x="768" y="156" class="s">피해 금액 집계</text>
+
+  <path d="M240,110 H265" class="ln" marker-end="url(#g)"/>
+  <path d="M480,110 H505" class="ln" marker-end="url(#g)"/>
+  <path d="M720,110 H745" class="ln" marker-end="url(#g)"/>
+  <path d="M855,180 V215" class="ln" marker-end="url(#g)"/>
+
+  <!-- row 2 (right to left) -->
+  <rect x="750" y="220" width="210" height="160" rx="14" class="box" stroke="#fbbf24"/>
+  <circle cx="778" cy="250" r="15" fill="#fbbf24"/><text x="778" y="255" text-anchor="middle" class="num">5</text>
+  <text x="804" y="256" class="h">조치</text>
+  <text x="768" y="290" class="s">롤백 → 개발 AI 교차 확인</text>
+  <text x="768" y="312" class="s">점검 공지 게시</text>
+  <text x="768" y="334" class="s">보상 쿠폰 → 안전 관문</text>
+  <text x="768" y="356" class="s">사과 SNS는 초안만</text>
+
+  <rect x="510" y="220" width="210" height="160" rx="14" class="box"/>
+  <circle cx="538" cy="250" r="15" fill="#34d399"/><text x="538" y="255" text-anchor="middle" class="num">6</text>
+  <text x="564" y="256" class="h">복구 확인</text>
+  <text x="528" y="290" class="s">인프라 AI가 복구 확인</text>
+  <text x="528" y="312" class="s">처리 시간(MTTR) 계산</text>
+
+  <rect x="270" y="220" width="210" height="160" rx="14" class="box"/>
+  <circle cx="298" cy="250" r="15" fill="#34d399"/><text x="298" y="255" text-anchor="middle" class="num">7</text>
+  <text x="324" y="256" class="h">기록</text>
+  <text x="288" y="290" class="s">재무 AI: 장애 비용 기록</text>
+  <text x="288" y="312" class="s">아카이브 AI: 사례 저장</text>
+  <text x="288" y="334" class="s">→ 다음 장애 때 검색됨</text>
+
+  <path d="M750,300 H725" class="ln" marker-end="url(#g)"/>
+  <path d="M510,300 H485" class="ln" marker-end="url(#g)"/>
+
+  <rect x="30" y="220" width="210" height="160" rx="14" fill="#123227" stroke="#34d399" stroke-width="2"/>
+  <text x="135" y="282" text-anchor="middle" class="h">감지 → 기록</text>
+  <text x="135" y="320" text-anchor="middle" font-size="34" font-weight="800" fill="#34d399">36초</text>
+  <text x="135" y="352" text-anchor="middle" class="s">AI 사이 요청 17건</text>
+  <path d="M270,300 H245" class="ln" marker-end="url(#g)"/>
+</svg>

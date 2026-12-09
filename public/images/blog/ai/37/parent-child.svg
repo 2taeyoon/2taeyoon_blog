@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .m{font-size:15px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+    </style>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="#0f1629"/>
+
+  <rect x="30" y="40" width="470" height="280" rx="16" fill="#18223a" stroke="#7aa7ff" stroke-width="2"/>
+  <text x="54" y="74" class="h">부모 = 가이드의 절 하나 (예: "도련")</text>
+  <text x="54" y="98" class="s">자식 = 그 절을 150자씩 자른 조각 (25자씩 겹침)</text>
+
+  <rect x="54" y="122" width="250" height="48" rx="10" fill="#22304f" stroke="#3a4a70"/>
+  <text x="70" y="152" class="m">조각 1</text>
+  <rect x="230" y="182" width="250" height="48" rx="10" fill="#123227" stroke="#34d399" stroke-width="2"/>
+  <text x="246" y="212" class="m">조각 2 ← 검색에 걸림</text>
+  <rect x="54" y="242" width="250" height="48" rx="10" fill="#22304f" stroke="#3a4a70"/>
+  <text x="70" y="272" class="m">조각 3</text>
+  <rect x="230" y="122" width="74" height="48" rx="0" fill="#7aa7ff" opacity="0.18"/>
+  <text x="267" y="116" text-anchor="middle" class="s">겹침</text>
+
+  <path d="M520,180 H585" stroke="#8ea2c8" stroke-width="2.5" marker-end="url(#g)"/>
+
+  <rect x="600" y="40" width="330" height="280" rx="16" fill="#123227" stroke="#34d399" stroke-width="2"/>
+  <text x="765" y="84" text-anchor="middle" class="h">돌려줄 때는</text>
+  <text x="765" y="112" text-anchor="middle" class="h">부모 절 전체</text>
+  <text x="765" y="168" text-anchor="middle" class="s">작은 조각으로 찾으니</text>
+  <text x="765" y="190" text-anchor="middle" class="s">정확하게 걸리고</text>
+  <text x="765" y="232" text-anchor="middle" class="s">큰 절로 돌려주니</text>
+  <text x="765" y="254" text-anchor="middle" class="s">문맥이 끊기지 않는다</text>
+</svg>

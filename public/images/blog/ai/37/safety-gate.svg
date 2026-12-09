@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .no{font-size:13px;font-weight:700;fill:#f87171}
+      .ok{font-size:13px;font-weight:700;fill:#34d399}
+      .ln{stroke:#8ea2c8;stroke-width:2;fill:none}
+      .rl{stroke:#f87171;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="700" rx="20" fill="#0f1629"/>
+
+  <rect x="40" y="28" width="580" height="66" rx="14" fill="#1b2a4d" stroke="#7aa7ff" stroke-width="2"/>
+  <text x="330" y="56" text-anchor="middle" class="h">마케팅 AI의 요청</text>
+  <text x="330" y="80" text-anchor="middle" class="s">"쿠폰 100장 × 5,000원 = 50만 원, 발급해도 돼?"</text>
+  <path d="M330,94 V120" class="ln" marker-end="url(#g)"/>
+
+  <rect x="40" y="124" width="580" height="58" rx="12" class="box"/>
+  <text x="62" y="159" class="h">① 등록된 작업이고, 그 작업의 담당 AI가 요청했나?</text>
+  <rect x="40" y="206" width="580" height="58" rx="12" class="box"/>
+  <text x="62" y="241" class="h">② 금액을 직접 다시 계산하면 요청한 총액과 같은가?</text>
+  <rect x="40" y="288" width="580" height="58" rx="12" class="box"/>
+  <text x="62" y="323" class="h">③ 기준 금액 · 하루 한도 안인가?</text>
+  <path d="M330,182 V202 M330,264 V284" class="ln"/>
+  <text x="342" y="197" class="ok">예</text><text x="342" y="279" class="ok">예</text>
+
+  <path d="M620,153 H700 M620,235 H700 M620,317 H700" class="rl"/>
+  <path d="M700,153 V317" class="rl"/>
+  <path d="M700,235 H730" class="rl" marker-end="url(#r)"/>
+  <text x="640" y="146" class="no">아니오</text><text x="640" y="228" class="no">아니오</text><text x="640" y="310" class="no">아니오</text>
+
+  <rect x="734" y="172" width="196" height="126" rx="16" fill="#2a1820" stroke="#f87171" stroke-width="2"/>
+  <text x="832" y="214" text-anchor="middle" class="h">C등급</text>
+  <text x="832" y="242" text-anchor="middle" class="s">사람 승인 대기</text>
+  <text x="832" y="266" text-anchor="middle" class="s">근거 리포트와 함께</text>
+
+  <path d="M330,346 V378" class="ln" marker-end="url(#g)"/>
+  <text x="342" y="368" class="ok">모두 통과 → 규칙표에 적힌 등급대로</text>
+
+  <rect x="40" y="384" width="270" height="130" rx="14" fill="#123227" stroke="#34d399" stroke-width="2"/>
+  <text x="175" y="422" text-anchor="middle" class="h">A등급</text>
+  <text x="175" y="452" text-anchor="middle" class="s">위험이 낮은 일</text>
+  <text x="175" y="476" text-anchor="middle" class="s">바로 실행 허락</text>
+
+  <rect x="345" y="384" width="270" height="130" rx="14" fill="#2b2611" stroke="#fbbf24" stroke-width="2"/>
+  <text x="480" y="422" text-anchor="middle" class="h">B등급</text>
+  <text x="480" y="452" text-anchor="middle" class="s">검증 담당 AI가 교차 확인</text>
+  <text x="480" y="476" text-anchor="middle" class="s">예: 롤백 → 개발 AI가 확인</text>
+  <text x="480" y="500" text-anchor="middle" class="s">30초 안에 승인 없으면 C</text>
+
+  <rect x="650" y="384" width="280" height="130" rx="14" fill="#2a1820" stroke="#f87171" stroke-width="2"/>
+  <text x="790" y="422" text-anchor="middle" class="h">C등급</text>
+  <text x="790" y="452" text-anchor="middle" class="s">되돌리기 어려운 일</text>
+  <text x="790" y="476" text-anchor="middle" class="s">외부 게시 · 큰 금액 · 재부팅</text>
+  <text x="790" y="500" text-anchor="middle" class="s">사람이 직접 승인</text>
+
+  <rect x="40" y="544" width="890" height="126" rx="16" fill="#1d1420" stroke="#f87171" stroke-dasharray="6 6"/>
+  <text x="62" y="580" class="h" fill="#f87171">fail-closed: 확인할 수 없으면 막는다</text>
+  <text x="62" y="610" class="s">관문에 연결이 안 됨 · 응답이 깨짐 · 검증 AI 무응답 · 기록 파일에 못 씀 → 모두 거절</text>
+  <text x="62" y="636" class="s">요청 쪽이 "이건 A등급이에요"라고 적어 보내도 판정에는 쓰지 않는다</text>
+  <text x="62" y="660" class="s">같은 요청은 같은 판정을 돌려줘서 두 번 실행되지 않는다</text>
+</svg>

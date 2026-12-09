@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 690" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:18px;font-weight:700;fill:#eef2fa}
+      .m{font-size:16px;font-weight:700;fill:#eef2fa}
+      .s{font-size:13.5px;font-weight:500;fill:#9fb0cf}
+      .ln{stroke:#8ea2c8;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="960" height="690" rx="20" fill="#0f1629"/>
+
+  <rect x="30" y="28" width="440" height="122" rx="16" fill="#1b2a4d" stroke="#7aa7ff" stroke-width="2"/>
+  <text x="250" y="60" text-anchor="middle" class="h">사용자 브라우저</text>
+  <text x="250" y="88" text-anchor="middle" class="s">A. 바로 검사 — 서버 없이 브라우저 안에서 계산</text>
+  <text x="250" y="110" text-anchor="middle" class="s">PDF 분석 · 색 차이 예측 · 가이드 검색</text>
+  <text x="250" y="132" text-anchor="middle" class="s">(임베딩 모델도 브라우저에서 돈다)</text>
+
+  <rect x="510" y="28" width="420" height="122" rx="16" class="box"/>
+  <text x="720" y="60" text-anchor="middle" class="h">Next.js 화면 (Vercel)</text>
+  <text x="720" y="88" text-anchor="middle" class="s">화면만 내려 준다</text>
+  <text x="720" y="110" text-anchor="middle" class="s">무거운 일은 하지 않음</text>
+  <path d="M510,89 H475" class="ln" marker-end="url(#g)"/>
+
+  <path d="M250,150 V186" class="ln" marker-end="url(#g)"/>
+  <text x="262" y="174" class="s">B. 에이전트 검사</text>
+
+  <rect x="30" y="190" width="900" height="54" rx="14" fill="#1f1a10" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="480" y="223" text-anchor="middle" class="m">Cloudflare Tunnel — 공유기 포트를 열지 않고 고정 주소 연결 · 오케스트레이터 하나만 노출</text>
+  <path d="M480,244 V290" class="ln" marker-end="url(#g)"/>
+
+  <rect x="30" y="270" width="900" height="360" rx="18" fill="#121a2d" stroke="#2f3d60" stroke-dasharray="8 6"/>
+  <text x="52" y="298" class="s">개인 PC</text>
+
+  <rect x="290" y="294" width="380" height="74" rx="14" fill="#1b2a4d" stroke="#7aa7ff" stroke-width="2"/>
+  <text x="480" y="326" text-anchor="middle" class="h">오케스트레이터</text>
+  <text x="480" y="352" text-anchor="middle" class="s">켜진 에이전트로만 계획 · 같은 단계는 동시에</text>
+
+  <path d="M480,368 V392 M150,392 H810" class="ln"/>
+  <path d="M150,392 V406 M370,392 V406 M590,392 V406 M810,392 V406" class="ln" marker-end="url(#g)"/>
+  <text x="492" y="386" class="s">A2A</text>
+
+  <rect x="60" y="410" width="180" height="76" rx="12" class="box" stroke="#f87171"/>
+  <text x="150" y="442" text-anchor="middle" class="m">안전 관문</text><text x="150" y="466" text-anchor="middle" class="s">등급 판정 · 감사 기록</text>
+  <rect x="280" y="410" width="180" height="76" rx="12" class="box"/>
+  <text x="370" y="442" text-anchor="middle" class="m">사전 검사</text><text x="370" y="466" text-anchor="middle" class="s">PDF 구조 · 해상도</text>
+  <rect x="500" y="410" width="180" height="76" rx="12" class="box"/>
+  <text x="590" y="442" text-anchor="middle" class="m">색상</text><text x="590" y="466" text-anchor="middle" class="s">색 차이 · 잉크량</text>
+  <rect x="720" y="410" width="180" height="76" rx="12" class="box" stroke="#34d399"/>
+  <text x="810" y="442" text-anchor="middle" class="m">인쇄 가이드</text><text x="810" y="466" text-anchor="middle" class="s">하이브리드 검색</text>
+
+  <rect x="60" y="502" width="180" height="76" rx="12" class="box"/>
+  <text x="150" y="534" text-anchor="middle" class="m">종이</text><text x="150" y="558" text-anchor="middle" class="s">종이 추천 · 불량 위험</text>
+  <rect x="280" y="502" width="180" height="76" rx="12" class="box"/>
+  <text x="370" y="534" text-anchor="middle" class="m">교정</text><text x="370" y="558" text-anchor="middle" class="s">규칙 + 형태소 + LLM</text>
+  <rect x="500" y="502" width="180" height="76" rx="12" class="box"/>
+  <text x="590" y="534" text-anchor="middle" class="m">보고서</text><text x="590" y="558" text-anchor="middle" class="s">결과 정리</text>
+  <rect x="720" y="502" width="180" height="76" rx="12" class="box" stroke="#a78bfa"/>
+  <text x="810" y="534" text-anchor="middle" class="m">원본 수정</text><text x="810" y="558" text-anchor="middle" class="s">DesignCraft (MCP)</text>
+
+  <text x="60" y="608" class="s">에이전트 9개 · Python 6개 + Node 3개 — 언어가 달라도 같은 A2A 약속으로 대화</text>
+  <text x="30" y="664" class="s">※ 검수 기능 자체도 MCP 서버로 공개해서, Claude Code · Cursor 같은 AI 도구에서 바로 부를 수 있다</text>
+</svg>

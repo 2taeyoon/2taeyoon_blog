@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8ea2c8"/></marker>
+    <marker id="bl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7aa7ff"/></marker>
+    <style>
+      .box{fill:#18223a;stroke:#2f3d60;stroke-width:1.5}
+      .h{font-size:19px;font-weight:700;fill:#eef2fa}
+      .m{font-size:16px;font-weight:700;fill:#eef2fa}
+      .s{font-size:14px;font-weight:500;fill:#9fb0cf}
+      .tag{font-size:14px;font-weight:700}
+    </style>
+  </defs>
+  <rect width="1000" height="760" rx="20" fill="#0f1629"/>
+
+  <!-- 사람 -->
+  <rect x="330" y="26" width="340" height="66" rx="14" class="box"/>
+  <text x="500" y="54" text-anchor="middle" class="h">운영 화면 (사람)</text>
+  <text x="500" y="78" text-anchor="middle" class="s">현황 보기 · 승인/거절 결정</text>
+  <path d="M500,92 V118" stroke="#8ea2c8" stroke-width="2" marker-end="url(#g)"/>
+
+  <!-- BFF -->
+  <rect x="330" y="122" width="340" height="66" rx="14" class="box"/>
+  <text x="500" y="150" text-anchor="middle" class="h">화면 중계 서버</text>
+  <text x="500" y="174" text-anchor="middle" class="s">토큰은 서버가 붙임 · 고객사 이벤트 수신</text>
+  <path d="M500,188 V214" stroke="#8ea2c8" stroke-width="2" marker-end="url(#g)"/>
+
+  <!-- 총괄 -->
+  <rect x="300" y="218" width="400" height="76" rx="16" fill="#1b2a4d" stroke="#7aa7ff" stroke-width="2"/>
+  <text x="500" y="251" text-anchor="middle" class="h">총괄 AI (오케스트레이터)</text>
+  <text x="500" y="277" text-anchor="middle" class="s">사건을 열고, 단계별로 일을 나눠 준다</text>
+
+  <!-- A2A bus -->
+  <path d="M500,294 V318" stroke="#7aa7ff" stroke-width="2.5"/>
+  <path d="M68,318 H932" stroke="#7aa7ff" stroke-width="2.5"/>
+  <text x="520" y="312" class="tag" fill="#7aa7ff">A2A · "이 일 해 줘"</text>
+  <g stroke="#7aa7ff" stroke-width="2.5">
+    <path d="M68,318 V334" marker-end="url(#bl)"/><path d="M176,318 V334" marker-end="url(#bl)"/><path d="M284,318 V334" marker-end="url(#bl)"/>
+    <path d="M392,318 V334" marker-end="url(#bl)"/><path d="M500,318 V334" marker-end="url(#bl)"/><path d="M608,318 V334" marker-end="url(#bl)"/>
+    <path d="M716,318 V334" marker-end="url(#bl)"/><path d="M824,318 V334" marker-end="url(#bl)"/><path d="M932,318 V334" marker-end="url(#bl)"/>
+  </g>
+
+  <!-- agents -->
+  <g>
+    <rect x="18" y="338" width="100" height="62" rx="12" class="box"/><text x="68" y="375" text-anchor="middle" class="m">고객지원</text>
+    <rect x="126" y="338" width="100" height="62" rx="12" class="box" stroke="#34d399"/><text x="176" y="375" text-anchor="middle" class="m">재무</text>
+    <rect x="234" y="338" width="100" height="62" rx="12" class="box"/><text x="284" y="375" text-anchor="middle" class="m">데이터분석</text>
+    <rect x="342" y="338" width="100" height="62" rx="12" class="box" stroke="#34d399"/><text x="392" y="375" text-anchor="middle" class="m">마케팅</text>
+    <rect x="450" y="338" width="100" height="62" rx="12" class="box"/><text x="500" y="375" text-anchor="middle" class="m">기획</text>
+    <rect x="558" y="338" width="100" height="62" rx="12" class="box"/><text x="608" y="375" text-anchor="middle" class="m">개발</text>
+    <rect x="666" y="338" width="100" height="62" rx="12" class="box" stroke="#34d399"/><text x="716" y="375" text-anchor="middle" class="m">인프라</text>
+    <rect x="774" y="338" width="100" height="62" rx="12" class="box"/><text x="824" y="375" text-anchor="middle" class="m">아카이브</text>
+    <rect x="882" y="338" width="100" height="62" rx="12" class="box"/><text x="932" y="375" text-anchor="middle" class="m">인사</text>
+  </g>
+  <text x="18" y="424" class="s">업무별 AI 에이전트 · 각자 독립된 서버 (초록 테두리 = 제가 맡은 부분)</text>
+
+  <!-- lower bus -->
+  <path d="M68,400 V444 M176,400 V444 M284,400 V444 M392,400 V444 M500,400 V444 M608,400 V444 M716,400 V444 M824,400 V444 M932,400 V444" stroke="#3a4766" stroke-width="1.5"/>
+  <path d="M68,444 H932" stroke="#3a4766" stroke-width="1.5"/>
+  <path d="M240,444 V474" stroke="#f87171" stroke-width="2.5" stroke-dasharray="3 5" marker-end="url(#g)"/>
+  <path d="M760,444 V474" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#g)"/>
+
+  <!-- safety & bus -->
+  <rect x="40" y="478" width="400" height="92" rx="16" fill="#2a1820" stroke="#f87171" stroke-width="2"/>
+  <text x="240" y="512" text-anchor="middle" class="h">안전 실행 관문</text>
+  <text x="240" y="538" text-anchor="middle" class="s">상태를 바꾸는 모든 작업은 여기서 허락받기</text>
+  <text x="240" y="558" text-anchor="middle" class="s">A 바로 실행 · B AI 교차 검증 · C 사람 승인</text>
+  <rect x="560" y="478" width="400" height="92" rx="16" fill="#211a37" stroke="#a78bfa" stroke-width="2"/>
+  <text x="760" y="512" text-anchor="middle" class="h">이벤트 버스 (Redis Streams)</text>
+  <text x="760" y="538" text-anchor="middle" class="s">"쿠폰 발급됨", "장애 발생" 같은 사실 방송</text>
+  <text x="760" y="558" text-anchor="middle" class="s">필요한 서비스가 알아서 받아 감</text>
+
+  <!-- corridor to externals -->
+  <path d="M500,444 V612" stroke="#8ea2c8" stroke-width="2" stroke-dasharray="2 5"/>
+  <path d="M185,612 H815" stroke="#8ea2c8" stroke-width="2" stroke-dasharray="2 5"/>
+  <path d="M185,612 V634 M500,612 V634 M815,612 V634" stroke="#8ea2c8" stroke-width="2" stroke-dasharray="2 5"/>
+  <text x="512" y="600" class="s">API · MCP로 연결</text>
+
+  <rect x="40" y="638" width="290" height="96" rx="14" class="box"/>
+  <text x="185" y="670" text-anchor="middle" class="h">가상 고객사 3곳</text>
+  <text x="185" y="696" text-anchor="middle" class="s">캣북스 · 스터디온에듀 · 누비투어</text>
+  <text x="185" y="718" text-anchor="middle" class="s">API로 읽고, 이벤트는 웹훅으로</text>
+  <rect x="355" y="638" width="290" height="96" rx="14" class="box" stroke="#34d399"/>
+  <text x="500" y="670" text-anchor="middle" class="h">DejaFix + Zabbix</text>
+  <text x="500" y="696" text-anchor="middle" class="s">서버 장애 감지 · 분석</text>
+  <text x="500" y="718" text-anchor="middle" class="s">과거 장애 검색(RAG)</text>
+  <rect x="670" y="638" width="290" height="96" rx="14" class="box"/>
+  <text x="815" y="670" text-anchor="middle" class="h">외부 서비스</text>
+  <text x="815" y="696" text-anchor="middle" class="s">LLM(Gemini·Claude) · Higgsfield(MCP)</text>
+  <text x="815" y="718" text-anchor="middle" class="s">YouTube · Instagram</text>
+</svg>
