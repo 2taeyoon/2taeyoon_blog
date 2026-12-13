@@ -9,8 +9,8 @@
 			"mdFile": "/images/blog/ai/37/37.md",
 			"image": "/images/blog/ai/37/main_image.webp",
 			"sortDate": "2026-12-09",
-			"title": "A2A·MCP·RAG 기술 총정리",
-			"subTitle": "두 프로젝트의 코드를 다시 훑으며 A2A, MCP, RAG, 임베딩, 벡터 검색, 하이브리드 검색이 무엇이고 우리 프로젝트에서 왜, 어떻게 쓰였는지 공부용으로 정리했습니다. 시스템 아키텍처와 안전 실행 관문, 세 가지 RAG의 비교까지 담았습니다.",
+			"title": "A2A·MCP·RAG 기술 정리",
+			"subTitle": "제가 참여한 두 프로젝트를 개념 → 왜 썼는지 → 어떻게 동작하는지 → 무엇과 연결되는지 를 중심으로 정리했습니다. 글이 길어서 순서를 먼저 적어 둡니다.",
 			"hashs": [
 				{"name": "#RAG"},
 				{"name": "#A2A"},
