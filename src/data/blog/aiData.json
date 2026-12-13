@@ -6,10 +6,44 @@
 				{"text": "AI" },
 				{"color": "greenBright"}
 			],
+			"mdFile": "/images/blog/ai/39/39.md",
+			"image": "/images/blog/ai/39/main_image.webp",
+			"sortDate": "2026-12-09",
+			"title": "A2A·MCP·RAG 기술 정리(3)",
+			"subTitle": "아카이브 AI의 RAG, 가상 고객사 3곳, 개인 프로젝트인 인쇄 검수 에이전트, 세 RAG 비교와 정리를 다룹니다.",
+			"hashs": [
+				{"name": "#RAG"},
+				{"name": "#MCP"},
+				{"name": "#하이브리드검색"}
+			]
+		},
+		{
+			"type": "blog/ai",
+			"category": [
+				{"text": "AI" },
+				{"color": "greenBright"}
+			],
+			"mdFile": "/images/blog/ai/38/38.md",
+			"image": "/images/blog/ai/38/main_image.webp",
+			"sortDate": "2026-12-09",
+			"title": "A2A·MCP·RAG 기술 정리(2)",
+			"subTitle": "결제 장애 시나리오, 안전 실행 관문, 재무 AI, 회사별 데이터 격리, DejaFix와 과거 장애 RAG를 다룹니다.",
+			"hashs": [
+				{"name": "#RAG"},
+				{"name": "#A2A"},
+				{"name": "#SafetyGate"}
+			]
+		},
+		{
+			"type": "blog/ai",
+			"category": [
+				{"text": "AI" },
+				{"color": "greenBright"}
+			],
 			"mdFile": "/images/blog/ai/37/37.md",
 			"image": "/images/blog/ai/37/main_image.webp",
 			"sortDate": "2026-12-09",
-			"title": "A2A·MCP·RAG 기술 정리",
+			"title": "A2A·MCP·RAG 기술 정리(1)",
 			"subTitle": "제가 참여한 두 프로젝트를 개념 → 왜 썼는지 → 어떻게 동작하는지 → 무엇과 연결되는지 를 중심으로 정리했습니다. 글이 길어서 순서를 먼저 적어 둡니다.",
 			"hashs": [
 				{"name": "#RAG"},
