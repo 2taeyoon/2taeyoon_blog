@@ -251,7 +251,9 @@ jobs:
           claude_args: >-
             --max-turns 8
             --model claude-haiku-5-5
-            --allowedTools "Bash(gh pr comment:*),Bash(gh pr merge:*)"
+            --allowedTools "Bash(gh:*)"
+          # 명령 결과를 로그에 남긴다 — 머지가 안 됐을 때 왜인지 보려고(PR #155).
+          show_full_output: true
 
       # 예비: 클로드가 명령을 빼먹어 머지되지 않았으면 셸이 대신 머지한다(PR #151에서 빼먹은 적이 있다).
       - name: 머지가 안 됐으면 셸이 대신 머지한다
