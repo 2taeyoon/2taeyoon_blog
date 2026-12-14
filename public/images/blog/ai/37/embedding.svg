@@ -30,7 +30,7 @@
   <path d="M520,330 L828,128" stroke="#7aa7ff" stroke-width="3.5" marker-end="url(#b)"/>
   <path d="M520,330 L790,108" stroke="#a78bfa" stroke-width="3.5" marker-end="url(#b2)"/>
   <path d="M520,330 L880,290" stroke="#fbbf24" stroke-width="3.5" marker-end="url(#o)"/>
-  <text x="535" y="92" class="s" fill="#34d399">각도가 작다 → 뜻이 비슷 (유사도 높음)</text>
+  <text x="535" y="92" class="s" style="fill:#34d399">각도가 작다 → 뜻이 비슷 (유사도 높음)</text>
   <text x="700" y="268" class="s">각도가 크다 → 뜻이 다름</text>
   <text x="890" y="355" text-anchor="end" class="s">실제로는 384~768개 숫자(차원)</text>
 </svg>

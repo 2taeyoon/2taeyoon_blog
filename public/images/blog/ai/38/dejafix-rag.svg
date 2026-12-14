@@ -16,7 +16,7 @@
   <text x="100" y="94" text-anchor="middle" class="h">수집</text>
   <text x="100" y="120" text-anchor="middle" class="s">장애 리포트 · 대응 문서</text>
   <text x="100" y="142" text-anchor="middle" class="s">조치 설명 · 해결 메모</text>
-  <rect x="203" y="60" width="170" height="110" rx="14" class="box" stroke="#f87171"/><rect x="203" y="60" width="170" height="5" rx="2" fill="#f87171"/>
+  <rect x="203" y="60" width="170" height="110" rx="14" class="box" style="stroke:#f87171;stroke-width:2.5"/><rect x="203" y="60" width="170" height="5" rx="2" fill="#f87171"/>
   <text x="288" y="94" text-anchor="middle" class="h">가리기</text>
   <text x="288" y="120" text-anchor="middle" class="s">IP · 토큰 · 비밀번호</text>
   <text x="288" y="142" text-anchor="middle" class="s">이메일을 지움</text>
@@ -39,15 +39,15 @@
   <text x="95" y="324" text-anchor="middle" class="h">질문</text>
   <text x="95" y="350" text-anchor="middle" class="s">가린 뒤 검색</text>
 
-  <rect x="225" y="240" width="250" height="76" rx="14" class="box" stroke="#fbbf24"/>
+  <rect x="225" y="240" width="250" height="76" rx="14" class="box" style="stroke:#fbbf24;stroke-width:2.5"/>
   <text x="350" y="272" text-anchor="middle" class="h">키워드 순위</text>
   <text x="350" y="298" text-anchor="middle" class="s">글자 3개 조각으로 일치 찾기</text>
-  <rect x="225" y="344" width="250" height="76" rx="14" class="box" stroke="#7aa7ff"/>
+  <rect x="225" y="344" width="250" height="76" rx="14" class="box" style="stroke:#7aa7ff;stroke-width:2.5"/>
   <text x="350" y="376" text-anchor="middle" class="h">벡터 순위</text>
   <text x="350" y="402" text-anchor="middle" class="s">유사도 0.65 미만은 버림</text>
   <path d="M175,330 H200 V278 H220 M200,330 V382 H220" class="ln" marker-end="url(#g)"/>
 
-  <rect x="525" y="290" width="160" height="80" rx="14" class="box" stroke="#34d399"/>
+  <rect x="525" y="290" width="160" height="80" rx="14" class="box" style="stroke:#34d399;stroke-width:2.5"/>
   <text x="605" y="324" text-anchor="middle" class="h">RRF 합치기</text>
   <text x="605" y="350" text-anchor="middle" class="s">순위 기반 1:1</text>
   <path d="M475,278 H500 V330 H520 M475,382 H500 V330" class="ln" marker-end="url(#g)"/>
