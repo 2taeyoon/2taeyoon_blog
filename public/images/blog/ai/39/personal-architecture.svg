@@ -41,13 +41,13 @@
   <path d="M150,392 V406 M370,392 V406 M590,392 V406 M810,392 V406" class="ln" marker-end="url(#g)"/>
   <text x="492" y="386" class="s">A2A</text>
 
-  <rect x="60" y="410" width="180" height="76" rx="12" class="box" stroke="#f87171"/>
+  <rect x="60" y="410" width="180" height="76" rx="12" class="box" style="stroke:#f87171;stroke-width:2.5"/>
   <text x="150" y="442" text-anchor="middle" class="m">안전 관문</text><text x="150" y="466" text-anchor="middle" class="s">등급 판정 · 감사 기록</text>
   <rect x="280" y="410" width="180" height="76" rx="12" class="box"/>
   <text x="370" y="442" text-anchor="middle" class="m">사전 검사</text><text x="370" y="466" text-anchor="middle" class="s">PDF 구조 · 해상도</text>
   <rect x="500" y="410" width="180" height="76" rx="12" class="box"/>
   <text x="590" y="442" text-anchor="middle" class="m">색상</text><text x="590" y="466" text-anchor="middle" class="s">색 차이 · 잉크량</text>
-  <rect x="720" y="410" width="180" height="76" rx="12" class="box" stroke="#34d399"/>
+  <rect x="720" y="410" width="180" height="76" rx="12" class="box" style="stroke:#34d399;stroke-width:2.5"/>
   <text x="810" y="442" text-anchor="middle" class="m">인쇄 가이드</text><text x="810" y="466" text-anchor="middle" class="s">하이브리드 검색</text>
 
   <rect x="60" y="502" width="180" height="76" rx="12" class="box"/>
@@ -56,7 +56,7 @@
   <text x="370" y="534" text-anchor="middle" class="m">교정</text><text x="370" y="558" text-anchor="middle" class="s">규칙 + 형태소 + LLM</text>
   <rect x="500" y="502" width="180" height="76" rx="12" class="box"/>
   <text x="590" y="534" text-anchor="middle" class="m">보고서</text><text x="590" y="558" text-anchor="middle" class="s">결과 정리</text>
-  <rect x="720" y="502" width="180" height="76" rx="12" class="box" stroke="#a78bfa"/>
+  <rect x="720" y="502" width="180" height="76" rx="12" class="box" style="stroke:#a78bfa;stroke-width:2.5"/>
   <text x="810" y="534" text-anchor="middle" class="m">원본 수정</text><text x="810" y="558" text-anchor="middle" class="s">DesignCraft (MCP)</text>
 
   <text x="60" y="608" class="s">에이전트 9개 · Python 6개 + Node 3개 — 언어가 달라도 같은 A2A 약속으로 대화</text>

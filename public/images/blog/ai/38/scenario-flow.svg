@@ -46,7 +46,7 @@
   <path d="M855,180 V215" class="ln" marker-end="url(#g)"/>
 
   <!-- row 2 (right to left) -->
-  <rect x="750" y="220" width="210" height="160" rx="14" class="box" stroke="#fbbf24"/>
+  <rect x="750" y="220" width="210" height="160" rx="14" class="box" style="stroke:#fbbf24;stroke-width:2.5"/>
   <circle cx="778" cy="250" r="15" fill="#fbbf24"/><text x="778" y="255" text-anchor="middle" class="num">5</text>
   <text x="804" y="256" class="h">조치</text>
   <text x="768" y="290" class="s">롤백 → 개발 AI 교차 확인</text>

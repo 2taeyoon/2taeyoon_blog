@@ -44,7 +44,7 @@
     <rect x="504" y="260" width="190" height="86" rx="14" class="box"/><rect x="504" y="260" width="190" height="5" rx="2" fill="#34d399"/>
     <text x="599" y="298" text-anchor="middle" class="h">LLM (G)</text>
     <text x="599" y="324" text-anchor="middle" class="s">질문 + 찾은 근거</text>
-    <rect x="741" y="260" width="190" height="86" rx="14" class="box" stroke="#34d399"/><rect x="741" y="260" width="190" height="5" rx="2" fill="#34d399"/>
+    <rect x="741" y="260" width="190" height="86" rx="14" class="box" style="stroke:#34d399;stroke-width:2.5"/><rect x="741" y="260" width="190" height="5" rx="2" fill="#34d399"/>
     <text x="836" y="298" text-anchor="middle" class="h">근거 있는 답</text>
     <text x="836" y="324" text-anchor="middle" class="s">출처와 함께</text>
     <path d="M220,303 H262" class="ln" marker-end="url(#a)"/>
