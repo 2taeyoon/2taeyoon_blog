@@ -72,11 +72,23 @@ jobs:
             지금까지 클로드가 고친 커밋 ${{ steps.count.outputs.fixes }}개, 이번에 고쳐도 되는가: **${{ steps.count.outputs.can_fix }}**
 
             **무엇을 지적하나** — 실제로 깨지는 것만. 글의 문체·표현·취향은 지적하지 않습니다.
-            이 블로그에서 특히 봅니다.
+            이 사이트는 **블로그**와 **포트폴리오** 두 부분입니다. 바뀐 파일에 맞는 항목을 봅니다.
+
+            블로그(`src/data/blog/`, `public/images/blog/`)
             - 글 카드(`src/data/blog/*Data.json`)의 `mdFile`·`image` 경로가 실제 파일과 맞는가. JSON 문법이 맞는가.
             - 글 본문(`public/images/blog/**/*.md`)의 `<img src="...">` 경로가 실제 파일을 가리키는가.
             - 카드 `title`을 바꾸면 글 주소(URL)가 바뀐다. 의도한 변경인지 PR 본문으로 확인하고, 아니면 지적.
             - 새 `main_image.webp`가 200KB를 넘지 않는가.
+
+            포트폴리오(`src/data/portfolio/`, `public/images/portfolio/`, `src/components/portfolio/`)
+            - 프로젝트(`src/data/portfolio/projectsData.json`)의 `mdFile`·`image` 경로가 실제 파일과 맞는가.
+            - `id`·`slug`가 다른 프로젝트와 겹치지 않는가. `slug`를 바꾸면 `/projects/<slug>` 주소가 바뀐다 — 의도한 변경인지 확인.
+            - `context`가 `src/data/portfolio/projects.ts`의 `ProjectContext` 값 중 하나인가.
+            - `skills`의 각 값이 `src/data/portfolio/skills.ts`의 `skillBadges` 키에 있는가(없으면 배지가 깨진다).
+            - `contribution`이 0~100 사이 숫자인가, `links[].type`이 `site`·`github`·`other` 중 하나인가.
+            - 프로젝트 상세 글(`public/images/portfolio/projects/<번호>/<번호>.md`)의 이미지 경로가 실제 파일을 가리키는가.
+
+            공통
             - SVG에서 `class`가 있는 요소에 `stroke=`·`fill=` 속성으로 색을 주면 클래스 규칙에 덮여 안 보인다 — `style="..."`로 줘야 한다.
             - 토큰·비밀번호·개인정보(남의 이름 등)가 커밋되지 않았는가.
             - 코드 변경이면 효과(useEffect) 안에서 setState를 바로 부르지 않는가, 빌드가 깨지지 않는가.

@@ -22,8 +22,14 @@ Next.js 15(App Router) 사이트입니다. 블로그 글과 포트폴리오 프�
 
 ## 포트폴리오
 
-- 프로젝트 목록: `src/data/portfolio/projectsData.json`
-- 프로젝트 상세 글·이미지: `public/images/portfolio/projects/<번호>/`
+- 프로젝트 목록: `src/data/portfolio/projectsData.json` (필드 정의는 `src/data/portfolio/projects.ts`의 `Project`)
+  - `id`·`slug`는 프로젝트마다 달라야 합니다. 상세 주소는 `/projects/<slug>`입니다.
+  - `context`는 `ProjectContext` 값 중 하나, `contribution`은 0~100입니다.
+  - `skills`는 `src/data/portfolio/skills.ts`의 `skillBadges` 키만 씁니다. 그 밖의 이름은 `libraries`에 적습니다.
+  - `links[].type`은 `site`·`github`·`other` 중 하나입니다.
+- 프로젝트 상세 글·이미지: `public/images/portfolio/projects/<번호>/<번호>.md`와 같은 폴더의 이미지
+  - 대표 이미지는 `main_image.webp`입니다.
+- 화면 컴포넌트: `src/components/portfolio/`
 
 ## 지킬 것
 
