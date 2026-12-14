@@ -38,3 +38,4 @@ Next.js 15(App Router) 사이트입니다. 블로그 글과 포트폴리오 프�
 - 효과(useEffect) 안에서 setState를 바로 부르지 않습니다.
 - 브랜치: 작업은 `dev`에서 하고 `dev → main` PR로 올립니다. 머지는 클로드 리뷰 워크플로가 합니다. 머지 뒤 dev는 main과 같은 커밋으로 맞춰집니다. `.github/workflows`를 고친 PR만은 클로드가 건너뛰므로 사람이 머지합니다.
 - `.github/`와 이 파일(`CLAUDE.md`)은 사람이 바꿉니다.
+- 리뷰·머지 봇 모델은 `claude-haiku-5-5`입니다.
