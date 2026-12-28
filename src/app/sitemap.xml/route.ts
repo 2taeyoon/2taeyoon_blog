@@ -34,11 +34,6 @@ function generateSitemap(paths: { url: string }[]) {
       <priority>1.0</priority>
     </url>
     <url>
-      <loc>${domain}/blog/design</loc>
-      <changefreq>weekly</changefreq>
-      <priority>1.0</priority>
-    </url>
-    <url>
       <loc>${domain}/blog/frontend</loc>
       <changefreq>weekly</changefreq>
       <priority>1.0</priority>
