@@ -23,23 +23,6 @@
 				{"text": "AI" },
 				{"color": "greenBright"}
 			],
-			"mdFile": "/images/blog/ai/41/41.md",
-			"image": "/images/blog/ai/41/main_image.webp",
-			"sortDate": "2026-12-28",
-			"title": "RF-DETR 파인튜닝, 점수가 올랐는데 모델을 바꾸지 않은 이유",
-			"subTitle": "산업 현장 사진으로 파인튜닝해 mAP는 올랐지만 놓친 사람이 늘어 교체를 보류한 과정입니다. 데이터 라이선스 확인과, 틀린 장면을 사람이 고쳐 다시 학습에 쓰는 방법도 다룹니다.",
-			"hashs": [
-				{"name": "#파인튜닝"},
-				{"name": "#RFDETR"},
-				{"name": "#HumanInTheLoop"}
-			]
-		},
-		{
-			"type": "blog/ai",
-			"category": [
-				{"text": "AI" },
-				{"color": "greenBright"}
-			],
 			"mdFile": "/images/blog/ai/40/40.md",
 			"image": "/images/blog/ai/40/main_image.webp",
 			"sortDate": "2026-12-28",
