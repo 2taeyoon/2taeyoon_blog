@@ -10,7 +10,8 @@ Next.js 15(App Router) 사이트입니다. 블로그 글과 포트폴리오 프�
 
 ## 블로그 글 구조
 
-- 카테고리: `ai`, `frontend`, `backend`, `design`
+- 카테고리: `ai`, `frontend`, `backend`
+  - `design`은 숨겨 두었습니다. 화면은 `src/app/blog/_design`, 데이터는 `designData.json`에 파일만 보존하며 사이트에서 읽지 않습니다.
 - 글 본문: `public/images/blog/<카테고리>/<번호>/<번호>.md`
   - 대표 이미지: 같은 폴더의 `main_image.webp` (200KB 이하)
   - 본문 이미지: 같은 폴더에 두고 `<img src="/images/blog/<카테고리>/<번호>/<파일>"/>`로 넣습니다.
