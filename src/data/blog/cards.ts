@@ -1,5 +1,4 @@
 import type { CardProps } from "@/types/blog/card.types";
-import designData from "./designData.json";
 import frontendData from "./frontendData.json";
 import backendData from "./backendData.json";
 import aiData from "./aiData.json";
@@ -20,13 +19,6 @@ export const BLOG_CATEGORIES = [
     href: "/blog/backend",
     sessionName: "backend",
     data: backendData,
-  },
-  {
-    id: "design",
-    label: "Design",
-    href: "/blog/design",
-    sessionName: "design",
-    data: designData,
   },
   {
     id: "ai",
