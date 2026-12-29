@@ -1,5 +1,10 @@
+import { CardProps } from "@/types/blog/card.types";
 import { MenuSection } from "@/types/blog/menu.types";
 import { allBlogCards, BLOG_CATEGORIES } from "./cards";
+
+function getSortDates(cards: CardProps[]) {
+  return cards.flatMap((card) => card.sortDate ?? []);
+}
 
 export const MENU_SECTIONS: MenuSection[] = [
   {
@@ -9,6 +14,7 @@ export const MENU_SECTIONS: MenuSection[] = [
     count: allBlogCards.length,
     type: "linkOnly",
     exact: true,
+    sortDates: getSortDates(allBlogCards),
   },
   ...BLOG_CATEGORIES.map(({ id, label, href, data }) => ({
     id,
@@ -16,5 +22,6 @@ export const MENU_SECTIONS: MenuSection[] = [
     href,
     count: data.cards.length,
     type: "linkOnly" as const,
+    sortDates: getSortDates(data.cards),
   })),
 ];

@@ -12,7 +12,7 @@
 }
 
 .banner_wrap .banner .banner_info .card_title { padding: 0 64px; font-size: 4.0rem; color: var(--textOnDark); text-align: center; font-weight: 700; font-family: "TTTtangsbudaejjigae", "Malgun Gothic", sans-serif; }
-.banner_wrap .banner .banner_info .card_date { display: flex; justify-content: center; padding: 16px 0; font-size: 1.6rem; }
+.banner_wrap .banner .banner_info .card_date { display: flex; justify-content: center; padding: 16px 0; color: var(--textOnDark); font-size: 1.6rem; }
 .banner_wrap .banner .banner_info .card_skill_wrap { padding: 8px 64px 8px; justify-content: center; }
 .banner_wrap .banner .banner_info .card_skill_wrap .card_skill { margin: 4px; }
 .banner_wrap .banner .banner_info .card_skill_wrap .card_skill .skill_img { width: 14px; height: 14px; }

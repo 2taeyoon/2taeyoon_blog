@@ -16,7 +16,7 @@ export default function Banner({ card }: BannerProps) {
 					</div>
         )}
 				<div className="card_title">{card?.title}</div>
-				<div className="card_date">{card?.date}</div>
+				<div className="card_date">{card?.sortDate}</div>
 				{ card.skills ?
 					<div className="card_skill_wrap">
 						{ card.skills.map((skill, skillIndex) => (

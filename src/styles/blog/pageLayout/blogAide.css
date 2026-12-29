@@ -31,6 +31,9 @@
 
 .menu_count { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; background-color: var(--borderSubtle); color: var(--blackmute); font-size: 1.2rem; font-weight: 600; line-height: 1; vertical-align: middle; }
 
+.menu_label { display: inline-flex; align-items: center; gap: 8px; }
+.menu_new { color: var(--redBright); font-size: 1.2rem; font-weight: 700; line-height: 1; }
+
 .blog_aide_menu_button img { width: 24px; height: 24px; }
 
 .blog_aide_bar { visibility: hidden; position: fixed; z-index: -1; top: 0; left: -20px; width: 20px; height: 100vh; border-right: 1px solid var(--borderLight); background: var(--white); transition: all .3s ease; cursor: pointer; }
