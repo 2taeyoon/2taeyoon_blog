@@ -9,7 +9,7 @@
 			"mdFile": "/images/blog/ai/42/42.md",
 			"image": "/images/blog/ai/42/main_image.webp",
 			"sortDate": "2026-12-28",
-			"title": "추가 학습 없이 사람을 덜 놓치는 법, 타일 추론과 TensorRT",
+			"title": "타일 추론과 TensorRT",
 			"subTitle": "모델을 다시 학습하지 않고 타일 추론과 안정화로 놓친 사람을 17명에서 5명으로 줄이고, TensorRT로 3배 빠르게 만든 과정을 정리했습니다. 늘어난 헛탐지와 여러 카메라 부하 시험 결과도 함께 담았습니다.",
 			"hashs": [
 				{"name": "#RFDETR"},
@@ -26,7 +26,7 @@
 			"mdFile": "/images/blog/ai/40/40.md",
 			"image": "/images/blog/ai/40/main_image.webp",
 			"sortDate": "2026-12-28",
-			"title": "작업자 탐지 모델 비교, 사람을 가장 덜 놓치는 모델 고르기",
+			"title": "작업자 오브젝트 디텍션 모델 비교",
 			"subTitle": "산업 현장 장면 105장으로 RF-DETR, YOLO, D-FINE 등 모델 11개를 비교했습니다. 놓친 사람 수를 기준으로 고른 이유와 신뢰도 기준값, 라이선스에서 주의할 점을 정리했습니다.",
 			"hashs": [
 				{"name": "#객체인식"},
