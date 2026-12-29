@@ -1,4 +1,5 @@
 import Link from "next/link";
+import NewBadge from "@/components/blog/aide/NewBadge";
 import { MenuSection } from "@/types/blog/menu.types";
 
 function closeMobileSidebar() {
@@ -38,7 +39,10 @@ export default function BlogAideMenu({
             <nav key={section.id} className="blog_aide_menu">
               <div className={`blog_aide_menu_category${active ? " active" : ""}`}>
                 <Link href={section.href} className="blog_aide_menu_title" suppressHydrationWarning onClick={closeMobileSidebar}>
-                  <span className="menu_title">{section.title}</span>
+                  <span className="menu_label">
+                    <span className="menu_title">{section.title}</span>
+                    {section.sortDates && <NewBadge sortDates={section.sortDates} />}
+                  </span>
                   {section.count != null && <span className="menu_count">{section.count}</span>}
                 </Link>
               </div>
