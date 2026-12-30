@@ -6,11 +6,11 @@
 				{"text": "AI" },
 				{"color": "greenBright"}
 			],
-			"mdFile": "/images/blog/ai/42/42.md",
-			"image": "/images/blog/ai/42/main_image.webp",
+			"mdFile": "/images/blog/ai/41/41.md",
+			"image": "/images/blog/ai/41/main_image.webp",
 			"sortDate": "2026-12-28",
 			"title": "타일 추론과 TensorRT",
-			"subTitle": "모델을 다시 학습하지 않고 타일 추론과 안정화로 놓친 사람을 17명에서 5명으로 줄이고, TensorRT로 3배 빠르게 만든 과정을 정리했습니다. 늘어난 헛탐지와 여러 카메라 부하 시험 결과도 함께 담았습니다.",
+			"subTitle": "모델을 다시 학습하지 않고 타일 추론과 안정화로 미탐률을 11.7%에서 3.4%로 줄이고, TensorRT로 3배 빠르게 만든 과정을 정리했습니다. 늘어난 헛탐지와 여러 카메라 부하 시험 결과도 함께 담았습니다.",
 			"hashs": [
 				{"name": "#RFDETR"},
 				{"name": "#TensorRT"},
