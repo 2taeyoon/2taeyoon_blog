@@ -39,11 +39,11 @@ export default function BlogAideMenu({
             <nav key={section.id} className="blog_aide_menu">
               <div className={`blog_aide_menu_category${active ? " active" : ""}`}>
                 <Link href={section.href} className="blog_aide_menu_title" suppressHydrationWarning onClick={closeMobileSidebar}>
-                  <span className="menu_label">
-                    <span className="menu_title">{section.title}</span>
-                    {section.sortDates && <NewBadge sortDates={section.sortDates} />}
+                  <span className="menu_title">
+                    {section.title}
+                    {section.count != null && ` (${section.count})`}
                   </span>
-                  {section.count != null && <span className="menu_count">{section.count}</span>}
+                  {section.sortDates && <NewBadge sortDates={section.sortDates} />}
                 </Link>
               </div>
             </nav>
