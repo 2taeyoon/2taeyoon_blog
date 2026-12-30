@@ -27,7 +27,7 @@
 			"image": "/images/blog/ai/40/main_image.webp",
 			"sortDate": "2026-12-28",
 			"title": "작업자 오브젝트 디텍션 모델 비교",
-			"subTitle": "산업 현장 장면 105장으로 RF-DETR, YOLO, D-FINE 등 모델 11개를 비교했습니다. 놓친 사람 수를 기준으로 고른 이유와 신뢰도 기준값, 라이선스에서 주의할 점을 정리했습니다.",
+			"subTitle": "산업 현장 장면으로 RF-DETR, YOLO, D-FINE 등 모델 11개를 비교했습니다. 미탐률을 기준으로 고른 이유와 임계값, 라이선스에서 주의할 점을 정리했습니다.",
 			"hashs": [
 				{"name": "#객체인식"},
 				{"name": "#RFDETR"},
