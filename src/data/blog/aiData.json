@@ -6,6 +6,23 @@
 				{"text": "AI" },
 				{"color": "greenBright"}
 			],
+			"mdFile": "/images/blog/ai/42/42.md",
+			"image": "/images/blog/ai/42/main_image.webp",
+			"sortDate": "2026-12-30",
+			"title": "엣지 AI 시스템 구조 정리",
+			"subTitle": "카메라와 센서의 데이터를 엣지 장비가 판단하고 서버와 화면으로 전달하는 일반적인 구조를 정리했습니다. 연결 방식, 추론과 판단의 분리, 타임랩스와 이벤트 저장 방법을 함께 담았습니다.",
+			"hashs": [
+				{"name": "#엣지AI"},
+				{"name": "#AIoT"},
+				{"name": "#시스템구조"}
+			]
+		},
+		{
+			"type": "blog/ai",
+			"category": [
+				{"text": "AI" },
+				{"color": "greenBright"}
+			],
 			"mdFile": "/images/blog/ai/41/41.md",
 			"image": "/images/blog/ai/41/main_image.webp",
 			"sortDate": "2026-12-28",
